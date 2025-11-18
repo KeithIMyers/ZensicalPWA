@@ -1,0 +1,2 @@
+[mkdocs.plugins]
+zensical_pwa = zensical_pwa.plugin:ZensicalPWAPlugin

@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+zensical_pwa/__init__.py
+zensical_pwa/plugin.py
+zensical_pwa.egg-info/PKG-INFO
+zensical_pwa.egg-info/SOURCES.txt
+zensical_pwa.egg-info/dependency_links.txt
+zensical_pwa.egg-info/entry_points.txt
+zensical_pwa.egg-info/requires.txt
+zensical_pwa.egg-info/top_level.txt

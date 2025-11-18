@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zensical-pwa"
+version = "0.2.0"
+description = "Progressive Web App (PWA) plugin for Zensical"
+readme = "README.md"
+requires-python = ">=3.10"
+
+authors = [
+  { name = "Keith Myers" }
+]
+
+# GPLv3-or-later; make sure you also have a LICENSE file in the repo.
+license = { text = "GPL-3.0-or-later" }
+
+dependencies = [
+  "zensical"
+]
+
+[project.urls]
+Homepage   = "https://github.com/KeithIMyers/ZensicalPWA"
+Repository = "https://github.com/KeithIMyers/ZensicalPWA"
+Issues     = "https://github.com/KeithIMyers/ZensicalPWA/issues"
+
+[project.entry-points."mkdocs.plugins"]
+# This is the plugin name used in zensical.toml:
+# [project.plugins.zensical_pwa]
+"zensical_pwa" = "zensical_pwa.plugin:ZensicalPWAPlugin"
